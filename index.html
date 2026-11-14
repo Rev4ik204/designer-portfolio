@@ -3,15 +3,15 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="./css/reset.css">
-    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/reset.css" />
+    <link rel="stylesheet" href="./css/style.css" />
     <title>Designer Portfolio</title>
   </head>
   <body>
     <header class="header">
       <div class="container">
         <nav class="nav">
-          <a href="#" class="">Logo</a>
+          <a href="#" class="logo_link">Logo</a>
           <ul class="nav_list">
             <li class="nav_item">
               <a href="#works" class="nav_item_link">About</a>
@@ -29,11 +29,13 @@
     <main class="main">
       <section class="hero">
         <div class="container">
-          <p class="hero_pre_text">Branding | Image making</p>
-          <h1 class="hero_title">My awesome portfolio</h1>
-          <p class="hero_post_text">
-            And I made it myself! Yes. In Figma with Anima
-          </p>
+          <div class="hero_info">
+            <p class="hero_pre_text">Branding | Image making</p>
+            <h1 class="hero_title">My awesome portfolio</h1>
+            <p class="hero_post_text">
+              And I made it myself! Yes. In Figma with Anima
+            </p>
+          </div>
           <picture>
             <source srcset="./images/image_hero.avif" type="image/avif" />
 
@@ -69,29 +71,40 @@
         </div>
       </section>
       <section class="product">
-        <h2></h2>
         <div class="container">
           <ul class="product_list">
-            <li>
-              <img src="./images/svg/Image_placeholder.svg" alt="" />
-              <h3>Product design</h3>
-              <p>
+            <li class="product_item">
+              <img
+                class="product_item_img"
+                src="./images/svg/Image_placeholder.svg"
+                alt=""
+              />
+              <h3 class="product_item_title">Product design</h3>
+              <p class="product_item_text">
                 This is a template Figma file, turned into code using Anima.
                 Learn more at AnimaApp.com
               </p>
             </li>
-            <li>
-              <img src="./images/svg/Image_placeholder2.svg" alt="" />
-              <h3>Art direction</h3>
-              <p>
+            <li class="product_item">
+              <img
+                class="product_item_img"
+                src="./images/svg/Image_placeholder2.svg"
+                alt=""
+              />
+              <h3 class="product_item_title">Art direction</h3>
+              <p class="product_item_text">
                 This is a template Figma file, turned into code using Anima.
                 Learn more at AnimaApp.com
               </p>
             </li>
-            <li>
-              <img src="./images/svg/Image_placeholder3.svg" alt="" />
-              <h3>Visual design</h3>
-              <p>
+            <li class="product_item">
+              <img
+                class="product_item_img"
+                src="./images/svg/Image_placeholder3.svg"
+                alt=""
+              />
+              <h3 class="product_item_title">Visual design</h3>
+              <p class="product_item_text">
                 This is a template Figma file, turned into code using Anima.
                 Learn more at AnimaApp.com
               </p>
@@ -116,8 +129,8 @@
                 />
               </picture>
 
-              <h3>Free Bird</h3>
-              <p>Lynyrd Skynyrd</p>
+              <h3 class="work_title">Free Bird</h3>
+              <p class="work_text">Lynyrd Skynyrd</p>
             </li>
 
             <li class="work">
@@ -133,8 +146,8 @@
                 />
               </picture>
 
-              <h3>Purple Haze</h3>
-              <p>Jimi Hendrix</p>
+              <h3 class="work_title">Purple Haze</h3>
+              <p class="work_text">Jimi Hendrix</p>
             </li>
 
             <li class="work">
