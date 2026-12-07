@@ -1,0 +1,51 @@
+@media screen and (max-width: 576px) {
+  .hero_about {
+    .container {
+      flex-wrap: wrap;
+      gap: 78px;
+
+      padding: 120px 30px;
+    }
+  }
+
+  /* -----ABOUT ME----- */
+  .about_me {
+    .container {
+      padding: 120px 30px;
+    }
+
+    .about_title_me {
+      font-family: var(--font-family);
+      font-weight: 500;
+      font-size: 24px;
+      line-height: 150%;
+      letter-spacing: 0.04em;
+      color: #2b2b2b;
+
+      margin-bottom: 65px;
+    }
+
+    .about_text1 {
+      font-family: var(--font-family);
+      font-weight: 600;
+      font-size: 16px;
+      line-height: 163%;
+      color: #f6dce9;
+
+      background: #009379;
+
+      margin-bottom: 5px;
+      padding-left: 2px;
+    }
+
+    .about_text2 {
+      font-family: var(--font-family);
+      font-weight: 400;
+      font-size: 16px;
+      line-height: 163%;
+      color: #2b2b2b;
+
+      margin-bottom: 5px;
+    }
+  }
+}
